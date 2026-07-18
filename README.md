@@ -33,7 +33,7 @@ Desain ini menerapkan tata letak *F-Pattern* dan penyorotan warna (*Color Highli
 <img width="1824" height="511" alt="Screenshot 2026-07-18 144703" src="https://github.com/user-attachments/assets/1853383f-2cad-4a4a-8f2f-31d994757c02" />
 
 
-*(File Excel interaktif dengan rumus Pivot lengkap tersedia di `HR Insurance Benefit Data_2.xlsx`)*
+*(File Excel interaktif dengan rumus Pivot lengkap tersedia di `HR Insurance Benefit Data Clean.xlsx`)*
 
 ---
 
